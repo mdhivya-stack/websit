@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zyloft Shoe Company</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 18px;
+      color: #007bff;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    #aboutUsText {
+      display: none;
+      margin-top: 30px;
+      font-size: 18px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Zyloft Shoe Company</h1>
+  
+  <nav>
+    <a id="aboutLink">About Us</a>
+    <!-- You can add more links here -->
+  </nav>
+
+  <div id="aboutUsText">
+    <p>
+      Zyloft Shoe Company is a leader in innovative footwear design, combining comfort, style, and sustainability.
+      Founded in 2010, we are committed to crafting shoes that not only look good but also feel good and do good.
+      Every pair is made with eco-friendly materials and a passion for quality. Step into the future with Zyloft.
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("aboutLink").addEventListener("click", function() {
+      const aboutText = document.getElementById("aboutUsText");
+      aboutText.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
